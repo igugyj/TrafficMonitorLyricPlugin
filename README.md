@@ -16,7 +16,7 @@
 - 鼠标悬停 ToolTip 显示歌曲名 - 歌手
 - 所有设置保存到 `.ini` 文件
 
-![](/Screenshots/image.png)
+![](/Screenshots/preview.webp)
 
 ## 下载
 
